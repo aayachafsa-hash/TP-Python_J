@@ -1,0 +1,3 @@
+Le nombre de mots : 60
+Les top 5 mots : ['python', 'pratique', 'de', 'des', 'à']
+Le texte nettoye : bonjour tout le monde bienvenue dans ce cours dinitiation à python python est un langage simple puissant et très populaire python permet de faire beaucoup de choses analyser des données créer des sites web automatiser des tâches apprendre python cest facile avec de la pratique pratique pratique et encore pratique merci à tous les étudiants pour leur attention

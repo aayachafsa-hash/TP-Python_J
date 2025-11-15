@@ -1,0 +1,4 @@
+Bonjour tout le monde ! Bienvenue dans ce cours d'initiation à Python.
+Python est un langage simple, puissant et très populaire. Python permet de faire beaucoup de choses : analyser des données, créer des sites web, automatiser des tâches...
+Apprendre Python, c'est facile avec de la pratique. Pratique, pratique, et encore pratique.
+Merci à tous les étudiants pour leur attention.

@@ -1,0 +1,5 @@
+Bonjour, mon adresse est alice@gmail.com
+Autre contact : bob@yahoo.fr
+Test invalide : @invalid.com — user@@domain — charly@localhost
+Contact pro : diane+promo@univ-montpellier.fr
+Merci ! — e-mail: eve123@outlook.co.uk

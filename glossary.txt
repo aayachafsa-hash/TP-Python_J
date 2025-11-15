@@ -1,0 +1,15 @@
+calme : 2
+cherche : 1
+endroit : 1
+enfin : 1
+je : 2
+le : 1
+me : 1
+moment : 1
+penser : 1
+peu : 1
+pour : 2
+reposer : 1
+soir : 1
+trouve : 1
+un : 3
